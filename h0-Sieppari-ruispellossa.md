@@ -16,7 +16,7 @@ Tuplaklikkauksen jälkeen näkymä näytti tältä:
 
 Wireshark antaa paljon tietoja paketteihin liittyen, kuten IP osoitteet ja porttien numerot liikenteen välillä.
 
-Kun avasin sivun google.com, wireshark tulosti tiedot kyseisestä liikenteestä.
+Kun avasin sivun google.com, wireshark tulosti tiedot kyseisestä liikenteestä. Filtteröin tulokset syöttämällä "Apply a display filter" kohtaan DNS. DNS filtterin avulla sain selville palvelimen osoitteen nimen. 
 
 ![2023-03-27_11-04](https://user-images.githubusercontent.com/112076418/227879385-4a1fdecd-61b0-4a89-99af-2ea0ab135af2.png)
 
