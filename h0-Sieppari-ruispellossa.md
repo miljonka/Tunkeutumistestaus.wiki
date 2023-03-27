@@ -10,7 +10,7 @@ Valitsin siepattavaksi eth0 interfacen tuplaklikkaamalla.
 
 Tuplaklikkauksen jälkeen näkymä näytti tältä: 
 
-![2023-03-27_10-06](https://user-images.githubusercontent.com/112076418/227866168-c197d78b-f2d1-471b-81f7-7c05c86dfa47.png)
+![123](https://user-images.githubusercontent.com/112076418/227870296-81224cfd-459a-46a0-96b7-90f12a29579a.png)
 
 Wireshark antaa paljon tietoja paketteihin liittyen, kuten IP osoitteet ja porttien numerot liikenteen välillä.
 
