@@ -93,7 +93,7 @@ Valitsin moduulin komennolla `use 0` ja sitten syötin `options`, että tiedän 
 
 ![2023-03-27_16-25](https://user-images.githubusercontent.com/112076418/227950690-cb6a2aea-5a2e-426c-b2b5-7022781a12ee.png)
 
-RHOSTS kohtaan piti laittaa kohteen IP-osoite eli: 192.168.56.5. Tämä onnistui komennola `setg RHOSTS 192.168.56.5`. setg tekee IP osoitteesta globaalin muuttujan, joten exploitit käyttävät jatkossa aina samaa IP:tä ellei toisin määritetä.
+RHOSTS kohtaan piti laittaa kohteen IP-osoite eli: 192.168.56.5. Tämä onnistui komennolla `setg RHOSTS 192.168.56.5`. Setg tekee IP osoitteesta globaalin muuttujan, joten exploitit käyttävät jatkossa aina samaa IP:tä ellei toisin määritetä.
 
 IP-osoitteen asettamisen jälkeen käynnistin hyökkäyksen komennolla: `run`
 
