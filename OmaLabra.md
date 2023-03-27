@@ -99,7 +99,7 @@ IP-osoitteen asettamisen jälkeen käynnistin hyökkäyksen komennolla: `run`
 
 ![kuva](https://user-images.githubusercontent.com/112076418/227952264-12e4e129-50e8-431c-a056-61db466e5f2d.png)
 
-Onnistui! Nytkun olin sisällä, niin tein itselleni samalla käyttäjän, jotta voin jatkossakin yhdistää koneelle:
+Onnistui! Nytkun olin sisällä ja pystyin syöttämään shell komentoja, niin tein itselleni samalla käyttäjän, jotta voin jatkossakin yhdistää koneelle:
 
 ![2023-03-27_16-35](https://user-images.githubusercontent.com/112076418/227954035-a025cff5-4b40-4661-ae23-43849ee783e8.png)
 
