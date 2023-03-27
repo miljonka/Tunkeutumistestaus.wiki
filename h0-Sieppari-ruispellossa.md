@@ -8,7 +8,7 @@ Valitsin siepattavaksi eth0 interfacen tuplaklikkaamalla.
 
 ![2023-03-27_09-56](https://user-images.githubusercontent.com/112076418/227863751-6e6e74b9-7b67-4d13-a241-6887e7383e21.png)
 
-Tuplaklikkauksen jälkeen näkymä näytti tältä, kun menin samaan aikaan googleen: 
+Tuplaklikkauksen jälkeen näkymä näytti tältä: 
 
 ![2023-03-27_10-06](https://user-images.githubusercontent.com/112076418/227866168-c197d78b-f2d1-471b-81f7-7c05c86dfa47.png)
 
