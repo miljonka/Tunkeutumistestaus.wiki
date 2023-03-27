@@ -1,6 +1,8 @@
 ### Sieppaa ja analysoi verkkoliikennettä
 
-Aloitin sieppaamalla omaa verkkoliikennettä wiresharkilla. Kali Linuxin komentoriville syötin komennon `wireshark`, joka käynnistää Network Analyzer ohjelman.
+Käytin tässä tehtävässä Kali Linux käyttöjärjestelmää, joka sisältää paljon työkaluja valmiiksi asennettuna.
+
+Aloitin sieppaamalla omaa verkkoliikennettä wiresharkilla. Komentoriville syötin komennon `wireshark`, joka käynnistää Network Analyzer ohjelman.
 
 ![2023-03-27_09-55](https://user-images.githubusercontent.com/112076418/227863449-79bc71ec-bcbc-4cff-9a1d-2d899b480cbe.png)
 
