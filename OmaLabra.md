@@ -16,7 +16,7 @@ Aloitin virtuaaliverkon luomisen lisäämällä verkkoadapterin, jonka avulla Ka
 
 ![2023-03-27_14-34](https://user-images.githubusercontent.com/112076418/227930238-63bf8541-297a-4d91-a661-39835a065d08.png)
 
-Loin VirtualBox Host-Only Ethernet Adapter #2 ja laitoin DHCP Server laatikkoon check merkin, joka jakaa automaattisesti IP-soitteet. 
+Loin VirtualBox Host-Only Ethernet Adapter #2 ja laitoin DHCP Server laatikkoon check merkin, joka jakaa automaattisesti IP-osoitteet. 
 
 ![2023-03-27_14-36](https://user-images.githubusercontent.com/112076418/227930733-25c66452-ca20-4508-880a-811ae2ac1383.png)
 
