@@ -188,7 +188,7 @@ Onnistui, nyt minulla oli pääsy tietokantoihin myös oman käyttäjän kautta.
 
 charlesreid1.com https://charlesreid1.com/wiki/Metasploitable/MySQL \
 JavaPoint https://www.javatpoint.com/mysql-tutorial \
-Tero Karvinen https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/#kertausmateriaalia \
+Tero Karvinen https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/#kertausmateriaalia 
 
 
 
