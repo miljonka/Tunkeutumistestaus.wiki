@@ -123,7 +123,7 @@ Palasin takaisin msfconsoleen ja syötin komennon `services 192.168.56.5`, jotta
 
 ![2023-03-29_18-54](https://user-images.githubusercontent.com/112076418/228596576-d0240690-0c08-4631-8592-d478d017d4a7.png)
 
-Minua kiinnosti kokeilla murtautua mySQL tietokantapalveluun käyttämällä brute-force login exploittia, jonka tarkoituksena on yrittää saada oikea käyttäjätunnus ja salasana selville automaattisesti kokeilemalla niiden eri yhdistelmiä. Käytin tehtävässä apuna [charlesreid1.com](https://charlesreid1.com/wiki/Metasploitable/MySQL) sivulta löytyvää ohjetta, sekä [Javapointin MyySQL tutorialia](https://www.javatpoint.com/mysql-tutorial)
+Minua kiinnosti kokeilla murtautua mySQL tietokantapalveluun käyttämällä brute-force login exploittia, jonka tarkoituksena on yrittää saada oikea käyttäjätunnus ja salasana selville automaattisesti kokeilemalla niiden eri yhdistelmiä. Käytin tehtävässä apuna [charlesreid1.com](https://charlesreid1.com/wiki/Metasploitable/MySQL) sivulta löytyvää ohjetta, sekä [Javapointin MySQL tutorialia](https://www.javatpoint.com/mysql-tutorial)
 
 Aloitin etsimällä sopivaa hyökkäystä ohjeiden mukaan komennolla `search mysql_login`
 
