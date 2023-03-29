@@ -1,4 +1,4 @@
-Tehtävänanto on Tero Karvisen [Penetration testing](https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/) kurssilta. 
+Tehtävänanto on Tero Karvisen [Penetration testing](https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/) kurssilta. Lähdin tekemään tehtäviä 27.3 pidettyjen oppituntien pohjalta.
 
 ### a) Asenna Kali virtuaalikoneeseen & b) Asenna Metasploitable 2 virtuaalikoneeseen
 
@@ -45,7 +45,7 @@ Adapteri #2 oli adapteri, joka oli tarkoitettu virtuaalikoneiden väliseen yhtey
 
 ![2023-03-27_15-08](https://user-images.githubusercontent.com/112076418/227937611-9e61e14d-4550-4378-a958-7245e5d1e171.png)
 
-Tulokset näyttivät, että netti ei toimi, joka oli tässä tapahuksessa toivottu tapahtuma! Sitten sama juttu Metasploitable 2 virtuaalikoneella:
+Tulokset näyttivät, että netti ei toimi, joka oli tässä tapauksessa toivottu tapahtuma! Sitten sama juttu Metasploitable 2 virtuaalikoneella:
 
 ![2023-03-27_14-57](https://user-images.githubusercontent.com/112076418/227938573-088b3e2c-3149-4bdd-8f10-51199fc6e47d.png)
 
@@ -177,6 +177,12 @@ Tämän jälkeen kirjauduin uudelleen sisään ja kun syötin uudelleen `show da
 
 
 Onnistui, nyt minulla oli pääsy tietokantoihin myös oman käyttäjän kautta.
+
+### Lähteet
+
+charlesreid1.com https://charlesreid1.com/wiki/Metasploitable/MySQL \
+Tero Karvinen https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/#kertausmateriaalia \
+JavaPoint https://www.javatpoint.com/mysql-tutorial
 
 
 
