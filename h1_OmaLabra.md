@@ -1,5 +1,11 @@
 Tehtävänanto on Tero Karvisen [Penetration testing](https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/) kurssilta. Lähdin tekemään tehtäviä 27.3 pidettyjen oppituntien pohjalta.
 
+### x) Lue ja tiivistä. (Tässä x-alakohdassa ei tarvitse tehdä testejä tietokoneella, vain lukeminen tai kuunteleminen ja tiivistelmä riittää. Tiivistämiseen riittää muutama ranskalainen viiva.) [Darknet Diaries](https://darknetdiaries.com/) tai Herrasmieshakkerit podcast, yksi vapaavalintainen jakso jommasta kummasta. 
+
+Kuuntelin Darknet Diaries jakson #49 nimeltä Elliot. Jakso kertoi ranskalaisesta harmaahattuhakkerista, joka murtautuu ilman lupaa eri sovelluksiin ja palveluihin ja tuo niiden haavoittuvuudet julkisesti esille. Elliot pyrkii sanojensa mukaan tekemään hyvää, ja varoittamaan ihmisiä ja yrityksiä mahdollisista puutteista sovelluksissa ja palveluissa. Elliot toimii twitterissä nimellä Elliot Alderson (@fs0c131y), jonne hän jakaa julkisesti sovellusten, palveluiden ja webbisivujen tietoturvaan liittyviä riskejä ja haavoittuvaisuuksia. Nimimerkki on saanut inspiraationsa sarjasta nimeltä Mr.Robot, jonka päähenkilö on hakkeri nimeltä Elliot Alderson.
+
+
+
 ### a) Asenna Kali virtuaalikoneeseen & b) Asenna Metasploitable 2 virtuaalikoneeseen
 
 Minulla oli jo entuudestaan asennettu Kali Linux, sekä Metasploitable 2 VirtualBoxiin. 
