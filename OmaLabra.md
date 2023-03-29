@@ -107,7 +107,11 @@ Lopetin metasploit session ja kokeilin yhdistää ssh:n avulla takaisin koneelle
 
 ![2023-03-27_16-43](https://user-images.githubusercontent.com/112076418/227956361-75740a59-c34e-4591-93fa-2c8b227963c0.png)
 
-Nyt minulla on pääsy koneelle, vaikka juuri tekemäni exploitti päivitettäisiin!
+Nyt minulla oli pääsy koneelle myös SSH-yhteyden avulla juuri tekemälleni käyttäjälle. Otin vielä talteen itselleni listan rekisteröidyistä käyttäjistä, joilla on pääsy koneelle komennolla: `cat /etc/passwd`
+
+![2023-03-29_16-09](https://user-images.githubusercontent.com/112076418/228546580-2a22aaf9-118f-474b-9dbf-960cd107fae4.png)
+
+
 
 
 
