@@ -1,3 +1,5 @@
+Tehtävänanto on Tero Karvisen [Penetration testing](https://terokarvinen.com/2023/tunkeutumistestaus-2023-kevat/) kurssilta. 
+
 ### a) Asenna Kali virtuaalikoneeseen & b) Asenna Metasploitable 2 virtuaalikoneeseen
 
 Minulla oli jo entuudestaan asennettu Kali Linux, sekä Metasploitable 2 VirtualBoxiin. 
@@ -63,13 +65,16 @@ Koneet vastaavat toisilleen ilman internettiä, eli host-only verkko toimii halu
 
 ###  d) Etsi Metasploitable porttiskannaamalla (db_nmap -sn). Tarkista selaimella, että löysit oikean IP:n - Metasploitablen etusivulla lukee Metasploitable.
 
-Oletin, että minulla oli jo oikea IP-osoite, joten kokeilin suoraan syöttää IP:n 192.168.56.5 selaimen osoitekenttään.
+Oletin, että minulla oli jo oikea IP-osoite aiemman porttiskannauksen tuloksen perusteella, joten kokeilin suoraan syöttää IP:n 192.168.56.5 selaimen osoitekenttään.
 
 ![2023-03-27_15-42](https://user-images.githubusercontent.com/112076418/227943640-180da7a7-180b-4852-b4b2-330533ee53f9.png)
+
 
 ### e) Porttiskannaa Metasploitable huolellisesti (db_nmap -A)
 
 Avasin Metasploit työkalun komennolla `sudo msfconsole` ja skannasin Metasploitable 2:n IP-osoitteen 192.168.56.5 komennolla `db_nmap -A 192.168.56.5`
+
+![2023-03-29_18-33](https://user-images.githubusercontent.com/112076418/228592575-4c31f7d2-f32e-42e5-b605-593eadf69246.png)
 
 
 ![2023-03-27_16-01](https://user-images.githubusercontent.com/112076418/227946454-cf8fea37-5518-4e58-9b49-f8d92fdf50be.png)
@@ -87,13 +92,13 @@ Aloitin etsimällä sopivaa exploittia syöttämällä komennon `search vsftpd`
 
 ![2023-03-27_16-17](https://user-images.githubusercontent.com/112076418/227948581-97503c25-a6ce-4cee-b0cc-a67a72bb2dd0.png)
 
-Yksi exploit löytyi! Exploitin description osuus kertoo VSFTPD versionumeron ja se on sama kuin Metasploit 2 koneessa, joka on hyvä juttu sillä kyseistä haavoittuvuutta ei ole välttämättä ehditty vielä korjata. 
+Yksi hyökkäys löytyi! Exploitin description osuus kertoo VSFTPD versionumeron ja se on sama kuin Metasploit 2 koneessa, joka on hyvä juttu sillä suurella todennäköisyydellä exploit toimii. 
 
 Valitsin moduulin komennolla `use 0` ja sitten syötin `options`, että tiedän mitä tietoja minun tulee lisätä, jotta hyökkäys voidaan käynnistää.
 
 ![2023-03-27_16-25](https://user-images.githubusercontent.com/112076418/227950690-cb6a2aea-5a2e-426c-b2b5-7022781a12ee.png)
 
-RHOSTS kohtaan piti laittaa kohteen IP-osoite eli: 192.168.56.5. Tämä onnistui komennolla `setg RHOSTS 192.168.56.5`. Setg tekee IP osoitteesta globaalin muuttujan, joten exploitit käyttävät jatkossa aina samaa IP:tä ellei toisin määritetä.
+RHOSTS kohtaan piti laittaa kohteen IP-osoite eli: 192.168.56.5. Tämä onnistui komennolla `setg RHOSTS 192.168.56.5`. Setg tekee IP osoitteesta globaalin muuttujan, joten kyseinen exploit käyttää jatkossa aina samaa IP:tä ellei toisin määritetä.
 
 IP-osoitteen asettamisen jälkeen käynnistin hyökkäyksen komennolla: `run`
 
@@ -112,7 +117,49 @@ Nyt minulla oli pääsy koneelle myös SSH-yhteyden avulla juuri tekemälleni k�
 ![2023-03-29_16-09](https://user-images.githubusercontent.com/112076418/228546580-2a22aaf9-118f-474b-9dbf-960cd107fae4.png)
 
 
-
-
-
 ###  g) vapaaehtoinen: Murtaudu johonkin toiseen Metasploitablen palveluun.
+
+Palasin takaisin msfconsoleen ja syötin komennon `services 192.168.56.5`, jotta pystyin tarkastelemaan kaikkia palveluita ja valitsemaan niistä yhden johon yrittäisin murtautua.
+
+![2023-03-29_18-54](https://user-images.githubusercontent.com/112076418/228596576-d0240690-0c08-4631-8592-d478d017d4a7.png)
+
+Minua kiinnosti kokeilla murtautua mySQL tietokantapalveluun käyttämällä brute-force login exploittia, jonka tarkoituksena on yrittää saada oikea käyttäjätunnus ja salasana selville automaattisesti kokeilemalla niiden eri yhdistelmiä. Käytin tehtävässä apuna [charlesreid1.com](https://charlesreid1.com/wiki/Metasploitable/MySQL) sivulta löytyvää ohjetta.
+
+Aloitin etsimällä sopivaa hyökkäystä ohjeiden mukaan komennolla `search mysql_login`
+
+![2023-03-29_18-59](https://user-images.githubusercontent.com/112076418/228597926-8f331074-d938-4964-9f7a-305e1d3132b4.png)
+
+Yksi löytyi. Valitsin sen komennolla `use 0` ja syötin `options` komennon, jotta nään mitä asetuksia minun tuli lisätä. 
+
+![2023-03-29_19-00](https://user-images.githubusercontent.com/112076418/228598430-6cb75ebd-5bfd-4aaa-9618-876f7a769f38.png)
+
+Minun piti syöttää kohteen osoite kohtaan RHOSTS, sekä tiedosto, joka sisältää salasanoja, joita hyökkäys kokeilee "root" käyttäjänimen kanssa. Tein työpöydälle simppelin tekstitiedoston nimeltä passwords.txt, jossa oli muutama huono salasana.
+
+![2023-03-29_19-13](https://user-images.githubusercontent.com/112076418/228601574-25d7e791-24c5-4d7f-9e80-336db1847d45.png)
+
+Sitten asetin asetukset ja käynnistin hyökkäyksen.
+
+![2023-03-29_19-15](https://user-images.githubusercontent.com/112076418/228602180-28e31892-7009-46ab-992b-9b617cda944a.png)
+
+Hyökkäys onnistui! MySQL palveluun pääsee sisälle käyttäjällä "root" ilman salasanaa. Metasploit ei suoraan avaa istuntoa, joten kokeilin manuaalisesti kirjautua mySQL palveluun komennolla: `mysql -h 192.168.56.5 -u root`. Parametrejä: `-h` = host, `-u` = user, `-p` = password (Tässä tapauksessa ei tarvinnut käyttää salasanaa)
+
+![2023-03-29_19-20](https://user-images.githubusercontent.com/112076418/228603397-8347535f-a5ab-4136-97cb-eaf36ee94d19.png)
+
+Pääsin sisälle ja aloin tutkimaan minkälaisiin tietokantoihin pääsin käsiksi syöttämällä SQL komennon `show databases;`
+
+![2023-03-29_19-27](https://user-images.githubusercontent.com/112076418/228605530-fcadf1e0-f4a4-4665-a4c3-a6b0e096eb8c.png)
+
+Päätin kurkistaa owasp10 tietokantaan komennolla `use owasp10;` ja katsomalla minkälaisia pöytiä oli tarjolla komennolla `show tables;`.
+
+![2023-03-29_19-32](https://user-images.githubusercontent.com/112076418/228606752-4da9aba0-9960-4591-bc56-398b07b9f7ab.png)
+
+Accounts pöytä näytti mielenkiintoiselta, joten tulostin kaikki sen tiedot näytölle komennolla: `SELECT * FROM accounts;`
+
+![2023-03-29_19-36](https://user-images.githubusercontent.com/112076418/228607881-fff47d32-a57d-4b46-8c7d-2e884a37e3fb.png)
+
+Jackpot! Selkeällä kirjoituksella käyttäjänimet ja salasanat ovat arvokasta tietoa, joten otin ne talteen.
+
+
+
+
+
