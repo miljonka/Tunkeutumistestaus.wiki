@@ -123,7 +123,7 @@ Palasin takaisin msfconsoleen ja syötin komennon `services 192.168.56.5`, jotta
 
 ![2023-03-29_18-54](https://user-images.githubusercontent.com/112076418/228596576-d0240690-0c08-4631-8592-d478d017d4a7.png)
 
-Minua kiinnosti kokeilla murtautua mySQL tietokantapalveluun käyttämällä brute-force login exploittia, jonka tarkoituksena on yrittää saada oikea käyttäjätunnus ja salasana selville automaattisesti kokeilemalla niiden eri yhdistelmiä. Käytin tehtävässä apuna [charlesreid1.com](https://charlesreid1.com/wiki/Metasploitable/MySQL) sivulta löytyvää ohjetta.
+Minua kiinnosti kokeilla murtautua mySQL tietokantapalveluun käyttämällä brute-force login exploittia, jonka tarkoituksena on yrittää saada oikea käyttäjätunnus ja salasana selville automaattisesti kokeilemalla niiden eri yhdistelmiä. Käytin tehtävässä apuna [charlesreid1.com](https://charlesreid1.com/wiki/Metasploitable/MySQL) sivulta löytyvää ohjetta, sekä [Javapointin MyySQL tutorialia](https://www.javatpoint.com/mysql-tutorial)
 
 Aloitin etsimällä sopivaa hyökkäystä ohjeiden mukaan komennolla `search mysql_login`
 
@@ -157,9 +157,26 @@ Accounts pöytä näytti mielenkiintoiselta, joten tulostin kaikki sen tiedot n�
 
 ![2023-03-29_19-36](https://user-images.githubusercontent.com/112076418/228607881-fff47d32-a57d-4b46-8c7d-2e884a37e3fb.png)
 
-Jackpot! Selkeällä kirjoituksella käyttäjänimet ja salasanat ovat arvokasta tietoa, joten otin ne talteen.
+Jackpot! Selkeällä kirjoituksella käyttäjänimet ja salasanat ovat arvokasta tietoa, joten otin ne talteen. Tämän jälkeen loin itselleni vielä käyttäjän mySQL palveluun, jotta pääsisin jatkossakin sisään. Tämä onnistui komennolla `CREATE USER 'pinokkio'@'192.168.56.3' IDENTIFIED BY 'salasana';` johon piti määrittää käyttäjänimen lisäksi mistä osoitteesta yhteyden voi muodostaa, sekä tunnistautuminen salasanalla, joka tässä tapauksessa oli "salasana". Tarkistin vielä, että lisääminen onnistui syöttämällä komennon `select user from mysql.user;`
+
+![2023-03-29_20-03](https://user-images.githubusercontent.com/112076418/228614171-d7005a09-84d0-434d-9005-56b88b1dd352.png)
+
+Seuraavaksi avasin toisen terminal ikkunan ja kokeilin kirjautua palveluun katsoakseni, että onko minulla pääsy tietokantoihin.
+
+![2023-03-29_20-54](https://user-images.githubusercontent.com/112076418/228626096-ce96e996-348e-4525-9e4c-9ce1a3180c57.png)
+
+Kirjautuminen onnistui, mutta en nähny kaikkia tietokantoja, joten menin takaisin aukiolevaan mySQL istuntoon ja annoin tekemälleni käyttäjälle kaikki oikeudet kaikkiin tietokantoihin komennolla `GRANT ALL PRIVILEGES ON *.* TO 'pinokkio'@'192.168.56.3' WITH GRANT OPTION;`
+
+![2023-03-29_20-58](https://user-images.githubusercontent.com/112076418/228649018-376745a6-7c25-471a-93e3-1b7e905a5e4d.png)
+
+Tämän jälkeen kirjauduin uudelleen sisään ja kun syötin uudelleen `show databases;`
 
 
+![2023-03-29_22-43](https://user-images.githubusercontent.com/112076418/228650202-7f020b24-b5be-4325-84bb-d700df881758.png)
+
+
+
+Onnistui, nyt minulla oli pääsy tietokantoihin myös oman käyttäjän kautta.
 
 
 
