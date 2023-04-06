@@ -139,7 +139,7 @@ Yksi löytyi. Valitsin sen komennolla `use 0` ja syötin `options` komennon, jot
 
 ![2023-03-29_19-00](https://user-images.githubusercontent.com/112076418/228598430-6cb75ebd-5bfd-4aaa-9618-876f7a769f38.png)
 
-Minun piti syöttää kohteen osoite kohtaan RHOSTS, sekä tiedosto, joka sisältää salasanoja, joita hyökkäys kokeilee "root" käyttäjänimen kanssa. Tein työpöydälle simppelin tekstitiedoston nimeltä passwords.txt, jossa oli muutama huono salasana.
+Minun piti syöttää kohteen osoite kohtaan RHOSTS, sekä tiedosto kohtaan PASS_FILE, joka sisältää salasanoja, joita hyökkäys kokeilee "root" käyttäjänimen kanssa. Tein työpöydälle simppelin tekstitiedoston nimeltä passwords.txt, jossa oli muutama huono salasana.
 
 ![2023-03-29_19-13](https://user-images.githubusercontent.com/112076418/228601574-25d7e791-24c5-4d7f-9e80-336db1847d45.png)
 
