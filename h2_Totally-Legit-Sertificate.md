@@ -264,7 +264,7 @@ Lauseke toimii koska '1' = '1' on TOSI, eikä etu- tai sukunimeä tarvita. Lause
 
 ![2023-04-11_11-04](https://user-images.githubusercontent.com/112076418/231096232-50d12e56-46a7-4454-ba34-d23252cd70a9.png)
 
-Login_Count = ? on PreparedStatement lauseke, joten ensimmäistä kenttää ei voi hyödyntää injektiossa. Mutoilin lausekkeen userid kohdan antamaan arvon TOSI, joka sivuuttaa kaiken muun kyselyssä ja tulostaa kaikki tiedot kohteesta `user_data`
+Login_Count = ? on parametrisoitu lauseke, joten ensimmäistä kenttää ei voi hyödyntää injektiossa. Mutoilin lausekkeen userid kohdan antamaan arvon TOSI, joka sivuuttaa kaiken muun kyselyssä ja tulostaa kaikki tiedot kohteesta `user_data`
 
 ```
 SELECT * From user_data WHERE Login_Count = 345 and userid= 0 or 1=1;
