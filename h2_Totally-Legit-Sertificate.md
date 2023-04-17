@@ -288,7 +288,7 @@ Mielenkiinnosta mietin, miten olisin tehnyt tehtävän, jos vain ensimmäinen ke
 ![2023-04-11_12-10](https://user-images.githubusercontent.com/112076418/231113099-a8314ff8-989a-4a1c-b4da-63ceb3806449.png) \
 ![2023-04-11_12-11](https://user-images.githubusercontent.com/112076418/231113102-29d44fd4-3494-4893-bcfc-32ed8daf586e.png)
 
-Ei toiminut, mutta virheilmoitus viittaa auth_tan kenttään, kokeilin tässä tehtävässä samaa mitä tein edellisessä, eli kommentoin auth_tan osion kokonaan ulos edellisessä lausekkeessa käyttämällä `--` lauseen lopussa: 
+Ei toiminut, mutta virheilmoitus viittaa auth_tan kenttään, joten kokeilin tässä tehtävässä samaa mitä tein edellisessä, eli kommentoin auth_tan osion kokonaan ulos edellisessä lausekkeessa käyttämällä `--` lauseen lopussa: 
 ```
 '; UPDATE employees SET salary = '13131313' WHERE userid='37648'--
 ```
