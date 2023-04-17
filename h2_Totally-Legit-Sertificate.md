@@ -35,7 +35,7 @@ Yksi tapa, jolla XSS hyökkäyksiltä voi suojautua on filtteröimällä käytt�
 
 ### a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.
 
-ZAP:in asennus onnistui terminalista käsin komennolla `sudo apt-get install zaproxy`. Käynnistin ZAP:in terminalista komennolla `zaproxy`. Kun ohjelma oli käynnistynyt, käynnistin Firefoxin ZAPin ylävalikosta, joka oli valmiiksi määritelty kulkemaan ZAPin kautta.
+ZAP:in asennus onnistui terminalista käsin komennolla `sudo apt-get install zaproxy` (https://www.kali.org/tools/zaproxy/). Käynnistin ZAP:in terminalista komennolla `zaproxy`. Kun ohjelma oli käynnistynyt, käynnistin Firefoxin ZAPin ylävalikosta, joka oli valmiiksi määritelty kulkemaan ZAPin kautta.
 
 ![2023-04-10_14-46](https://user-images.githubusercontent.com/112076418/230895773-51d97db5-eee9-4fa8-8142-7d55e08def22.png)
 
