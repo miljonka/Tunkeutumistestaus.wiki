@@ -67,7 +67,7 @@ SELECT * FROM products WHERE category = 'Corporate gifts' OR 1 = 1 --
 Harjoitus ratkaistu! Kaikenkaikkiaan näkyvällä olevia tuotteita oli 12 kappaletta, mutta injektion avulla näkyviin tuli 8 lisää, eli yhteensä 20 tuotetta!
 
 ### f) Vapaaehtoinen tai vaihtoehtotehtävä kohdille b-e: korkkaa yksi normaali kone HackTheBoxin Machines-kohdasta.
-
+```
 b) HTB. Tee HackTheBox.com tunnus. Avaa OpenVPN-yhteys "Starting Point" verkkoon. Estä tunnelin ulkopuolinen liikenne eli liikenne oikeaan Internettiin (vinkit alla). Testaa, että normaali Internet-liikenteesi on estetty.
 
 c) Meow. Käynnistä "Starting point": "Meow". (Spawn machine). Tallenna ruutukaappaus sivusta, jossa näkyy koneen osoite ja tunkeutumistehtäviä. Porttiskannaa kone ja analysoi tulokset. Suorita HTB:n antamat tehtävät. Raportoi normaalisti, "Starting point" -koneista saa julkaista läpikävelyohjeita.
@@ -75,8 +75,35 @@ c) Meow. Käynnistä "Starting point": "Meow". (Spawn machine). Tallenna ruutuka
 d) Fawn. Ratkaise Fawn. (HTB Starting point)
 
 e) Dancing. Ratkaise Dancing. (HTB Starting point)
+```
 
-Olin aikaisemmin jo tehnyt koneet Meow Fawn ja Dancing, joten Korvasin ylläolevat tehtävät [kurssikaverin](https://github.com/therealhalonen) suosittelemalla, helpoksi luokitellulla Squashed nimisellä koneella. Kone löytyy Retired välilehdeltä.
+Lyhyt VPN asennusohje muistiin:
+
+1. Lataa starting_point VPN HTB sivulta
+
+![2023-04-19_15-01](https://user-images.githubusercontent.com/112076418/233784815-03ded987-3056-4f7c-8a68-cd3b223a9493.png)
+
+2. Verkkoasetuksista VPN Connections > Configure VPN...
+
+![2023-04-19_13-19](https://user-images.githubusercontent.com/112076418/233784816-6a8669c7-527a-495a-9c1b-70650c60b609.png)
+
+3. "+" nappi aukaisee uuden valikon, josta voidaa määrittää yhteyden tyyppi
+
+![2023-04-22_15-26](https://user-images.githubusercontent.com/112076418/233784887-eb951320-08d5-43f8-b477-212f5c6dfeb0.png)
+
+4. Valinnaksi Import a saved VPN configuration, jonne liitetään ladattu tiedosto
+
+![2023-04-22_15-26_1](https://user-images.githubusercontent.com/112076418/233784828-3c1e074f-7799-4184-8728-47526fe6702c.png)
+
+ip a komennolla nähdään uusi yhteys tun0, joka on asennettu VPN yhteys. Sitten vielä tarkistus, että muu yhteys on estetty
+
+![2023-04-22_15-40](https://user-images.githubusercontent.com/112076418/233785270-c4234b6b-ac62-4270-bf90-37c3f3796734.png)
+
+Google ei vastaa, mutta kone HTB verkossa vastasi, eli tulos on haluttu.
+***
+
+
+Olin aikaisemmin jo tehnyt koneet Meow Fawn ja Dancing, joten Korvasin ylläolevat tehtävät kurssikaverin [Sickin](https://github.com/therealhalonen) suosittelemalla, helpoksi luokitellulla Squashed nimisellä koneella. Kone löytyy Retired välilehdeltä.
 
 ![2023-04-19_13-02](https://user-images.githubusercontent.com/112076418/233142115-318b76c6-377b-4ba8-bf90-4c7beb1c9617.png)
 
