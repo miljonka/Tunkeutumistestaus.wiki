@@ -113,13 +113,20 @@ Olin aikaisemmin jo tehnyt koneet Meow Fawn ja Dancing, joten Korvasin ylläolev
 
 Tämä oli minun ensimmäinen "normaali" HTB kone, joten käytin apuna HackTheBoxin sivulta ladattavaa Squashed Walkthrough ohjetta aina silloin, kun tuntui, että olin eksyksissä. 
 
+![2023-04-24_13-37](https://user-images.githubusercontent.com/112076418/233972750-06bbb2fd-50a0-43fa-b8ba-abf8843cad9e.png)
+
+
 Aloitin skannaamalla osoitteen 10.10.11.191 portit ja niiden palvelut versionumeroineen.
 
 ![kuva](https://user-images.githubusercontent.com/112076418/233142406-48a8d4b1-679a-45e0-a511-734d42918468.png)
 
 Osoitteesta löytyi neljä avointa porttia, jotka olivat 22 SSH, 80 HTTP, 111 RPCBIND ja 2049 NFS. Koneen kuvauksessa luki, että Squashed harjoituskoneessa on kyse väärin konfiguroidusta NFS (Network File Share) palvelusta, joka mahdollistaa esiintymisen toisena käyttäjänä. Tämän tiedon innoittamana lähdin tutkimaan https://resources.infosecinstitute.com/topic/exploiting-nfs-share/ artikkelia, jossa näytetään miten NFS haavoittuvuutta voidaan hyödyntää.
 
-HTTP 80 portti viittasi siihen, että koneella saattaisi olla nettisivu. Ennenkuin lähdin työstämään ja etsimään haavoittuvuutta NFS palvelusta, niin kävin vielä koneen osoitteessa 10.10.11.191 katsomassa olisiko siellä jotain mitä voisi hyödyntää, mutta tuloksetta. Sivulla ei näyttänyt nopeasti katsottuna olevan mitään, mitä olisi voinut hyödyntää, joten siirryin eteenpäin tutkimaan potentiaalista NFS haavoittuvuutta.
+HTTP 80 portti viittasi siihen, että koneella saattaisi olla nettisivu. Ennenkuin lähdin työstämään ja etsimään haavoittuvuutta NFS palvelusta, niin kävin vielä koneen osoitteessa 10.10.11.191 katsomassa olisiko siellä jotain mitä voisi hyödyntää. 
+
+![2023-04-24_13-44](https://user-images.githubusercontent.com/112076418/233974123-0f46d001-e4d6-4e6f-8e3f-6c8a81e03f9b.png)
+
+Sivulla ei näyttänyt nopeasti katsottuna olevan mitään näkyviä linkkejä tai kenttiä joita olisi voinut hyödyntää, joten siirryin eteenpäin tutkimaan potentiaalista NFS haavoittuvuutta.
 
 Annoin komennon `sudo showmount -e 10.10.11.191`, joka näytti tiedostopolut, jotka olivat jaettuina ja mountattavissa.
 
