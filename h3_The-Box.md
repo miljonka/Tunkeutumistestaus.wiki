@@ -11,29 +11,29 @@ Katsoin videon [HackTheBox - Shoppy](https://youtu.be/AJc53DUdt1M). Valitsin kys
 
 Avainkohtia videossa:
 - Error viestin avulla pättely, että kyseessä on NodeJS applikaatio (Cannot GET /)
-- Koska applikaation on perustuu NodeJS:ään, niin IpSec päättelee, että äppi käyttää mongoDB tietokantaa, eikä mySQL tietokantaa. 
+- Koska applikaation on perustuu [NodeJS:ään](https://www.simplilearn.com/tutorials/nodejs-tutorial/what-is-nodejs), niin IpSec päättelee, että äppi käyttää mongoDB tietokantaa, eikä mySQL tietokantaa. 
 - BurpSuitella payloadin tekeminen JSON muodossa, ei toiminut
 - noSQL boolean injektion suoritus jolla pääsi sisälle, `admin '||'1'=='1`
 - Käyttäjien tiedot sai ladattua samalla injektiolla hakupalkin kautta 
-- crackstationin avulla salasanahashien murtaminen
-- Mattermost subdomainin löytö Fuff työkalulla, jonne löydetyt kirjautumistiedot sopivat.
+- [crackstationin](https://crackstation.net/) avulla salasanahashien murtaminen
+- Mattermost subdomainin löytö [Fuff](https://github.com/ffuf/ffuf) työkalulla, jonne löydetyt kirjautumistiedot sopivat.
 
 ```
 ffuf -u http://shoppy.htb -H "Host: FUZZ.shoppy.htb" - w /opt/SecLists/Discovery/DNS/bitquark-subdomains-top100000.txt
 ```
 - subdomainista jaegerin käyttäjätietojen löytäminen keskustelukanavan kautta ja niiden käyttäminen ssh yhteyden muodostamiseksi
 - password managerin murtaminen, yritys cräshätä buffer overflown avulla, ei onnistunut
-- strings työkalun avulla salasana password manageriin, josta talteen sai deploy käyttäjän salasanan.
+- [strings](https://www.howtogeek.com/427805/how-to-use-the-strings-command-on-linux/) työkalun avulla salasana password manageriin, josta talteen sai deploy käyttäjän salasanan.
 ```
 strings -e -l password-manager
 sudo -u deploy /home/deploy/password-manager
 ```
 - ssh yhteys deploy käyttäjälle, josta alkoi käyttöoikeuksien laajentaminen
-- käyttöoikeuksien laajentaminen onnistui kontin avulla joka mountataan juureen.
+- käyttöoikeuksien laajentaminen onnistui [kontin](https://andrecamillo.medium.com/cyber-security-engineer-fundamentals-docker-and-containers-86dc2f63893b) avulla joka mountataan juureen.
 ```
 docker run --rm -it -v /:/mnt alpine /bin/sh
 ```
-- Bonuksena password managerin binaryn tutkiminen Ghidra työkalulla
+- Bonuksena password managerin binaryn tutkiminen [Ghidra](https://github.com/NationalSecurityAgency/ghidra) työkalulla
 
 ### a) We like to shop. Ratkaise Portswigger Academyn ["Lab: SQL injection vulnerability in WHERE clause allowing retrieval of hidden data"](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data). (Tee tarvittaessa tunnus Portswigger Academyyn).
 
