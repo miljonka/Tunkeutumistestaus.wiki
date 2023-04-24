@@ -119,7 +119,7 @@ Aloitin skannaamalla osoitteen 10.10.11.191 portit ja niiden palvelut versionume
 
 Osoitteesta löytyi neljä avointa porttia, jotka olivat 22 SSH, 80 HTTP, 111 RPCBIND ja 2049 NFS. Koneen kuvauksessa luki, että Squashed harjoituskoneessa on kyse väärin konfiguroidusta NFS (Network File Share) palvelusta, joka mahdollistaa esiintymisen toisena käyttäjänä. Tämän tiedon innoittamana lähdin tutkimaan https://resources.infosecinstitute.com/topic/exploiting-nfs-share/ artikkelia, jossa näytetään miten NFS haavoittuvuutta voidaan hyödyntää.
 
-HTTP 80 portti viittasi siihen, että koneella saattaa olla nettisivu. Ennenkuin lähdin työstämään ja etsimään haavoittuvuutta NFS palvelusta, niin kävin vielä koneen osoitteessa 10.10.11.191 katsomassa olisiko siellä jotain mitä voisi hyödyntää, mutta tuloksetta. Sivulla ei näyttänyt nopeasti katsottuna olevan mitään, mitä olisi voinut hyödyntää joten siirryin eteenpäin tutkimaan NFS haavoittuvuuksia.
+HTTP 80 portti viittasi siihen, että koneella saattaisi olla nettisivu. Ennenkuin lähdin työstämään ja etsimään haavoittuvuutta NFS palvelusta, niin kävin vielä koneen osoitteessa 10.10.11.191 katsomassa olisiko siellä jotain mitä voisi hyödyntää, mutta tuloksetta. Sivulla ei näyttänyt nopeasti katsottuna olevan mitään, mitä olisi voinut hyödyntää, joten siirryin eteenpäin tutkimaan potentiaalista NFS haavoittuvuutta.
 
 Annoin komennon `sudo showmount -e 10.10.11.191`, joka näytti tiedostopolut, jotka olivat jaettuina ja mountattavissa.
 
