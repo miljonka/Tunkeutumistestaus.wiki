@@ -102,16 +102,15 @@ ip a komennolla nähdään uusi yhteys tun0, joka on asennettu VPN yhteys. Sitte
 Google ei vastaa, mutta kone HTB verkossa vastasi, eli tulos on haluttu.
 ***
 
-
-Olin aikaisemmin jo tehnyt koneet Meow Fawn ja Dancing, joten Korvasin ylläolevat tehtävät kurssikaverin [Sickin](https://github.com/therealhalonen) suosittelemalla, helpoksi luokitellulla Squashed nimisellä koneella. Kone löytyy Retired välilehdeltä.
-
 ![2023-04-19_13-02](https://user-images.githubusercontent.com/112076418/233142115-318b76c6-377b-4ba8-bf90-4c7beb1c9617.png)
+
+Olin aikaisemmin jo tehnyt koneet Meow Fawn ja Dancing, joten korvasin ylläolevat tehtävät kurssikaverin [Sickin](https://github.com/therealhalonen) suosittelemalla, helpoksi luokitellulla Squashed nimisellä koneella. Kone löytyy Retired välilehdeltä.
 
 ![2023-04-19_13-07](https://user-images.githubusercontent.com/112076418/233141919-f6507051-cca8-4bbc-9bb8-b5a6de9b7841.png)
 
 ![htbSquashed](https://user-images.githubusercontent.com/112076418/233141634-a9f1f9f3-aa8c-4e07-8422-30f0d5a83c52.png)
 
-Tämä oli minun ensimmäinen "normaali" HTB kone, joten käytin apuna HackTheBoxin sivulta ladattavaa Squashed Walkthrough ohjetta aina silloin, kun tuntui, että olin eksyksissä. 
+Tämä oli minun ensimmäinen "normaali" HTB kone, joten käytin apuna HackTheBoxin sivulta ladattavaa Squashed Walkthrough ohjetta aina silloin, kun tuntui, että olin eksyksissä.
 
 ![2023-04-24_13-37](https://user-images.githubusercontent.com/112076418/233972750-06bbb2fd-50a0-43fa-b8ba-abf8843cad9e.png)
 
