@@ -11,7 +11,7 @@ Katsoin videon [HackTheBox - Shoppy](https://youtu.be/AJc53DUdt1M). Valitsin kys
 
 Avainkohtia videossa:
 - Error viestin avulla pättely, että kyseessä on NodeJS applikaatio (Cannot GET /)
-- Koska applikaation on perustuu [NodeJS:ään](https://www.simplilearn.com/tutorials/nodejs-tutorial/what-is-nodejs), niin IpSec päättelee, että äppi käyttää mongoDB tietokantaa, eikä mySQL tietokantaa. 
+- Koska applikaatio perustuu [NodeJS:ään](https://www.simplilearn.com/tutorials/nodejs-tutorial/what-is-nodejs), niin IpSec päättelee, että äppi käyttää mongoDB tietokantaa, eikä mySQL tietokantaa. 
 - BurpSuitella payloadin tekeminen JSON muodossa, ei toiminut
 - noSQL boolean injektion suoritus jolla pääsi sisälle, `admin '||'1'=='1`
 - Käyttäjien tiedot sai ladattua samalla injektiolla hakupalkin kautta 
