@@ -10,7 +10,7 @@ Tehtävänanto on Tero Karvisen [Penetration testing](https://terokarvinen.com/2
 Katsoin videon [HackTheBox - Shoppy](https://youtu.be/AJc53DUdt1M). Valitsin kyseisen videon siksi, että Shoppy ei ole vaikeusasteeltaa kovin vaikea ja se vaikutti helposti ymmärrettävältä. Videosta tehtyjen muistiinpanojen avulla voisin itse kokeilla murtaa kyseisen koneen jossain vaiheessa.
 
 Avainkohtia videossa:
-- Error viestin avulla pättely, että kyseessä on NodeJS applikaatio (Cannot GET /)
+- Error viestin avulla päättely, että kyseessä on NodeJS applikaatio (Cannot GET /)
 - Koska applikaatio perustuu [NodeJS:ään](https://www.simplilearn.com/tutorials/nodejs-tutorial/what-is-nodejs), niin IpSec päättelee, että äppi käyttää mongoDB tietokantaa, eikä mySQL tietokantaa. 
 - BurpSuitella payloadin tekeminen JSON muodossa, ei toiminut
 - noSQL boolean injektion suoritus jolla pääsi sisälle, `admin '||'1'=='1`
