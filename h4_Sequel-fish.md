@@ -314,7 +314,7 @@ Kokeilin cheatsheetin mukaista `SELECT banner FROM v$version` lauseketta muodoss
 Vastuakseksi tuli errori
 ![2023-05-05_11-32](https://user-images.githubusercontent.com/112076418/236412297-dbf9b383-149d-4b8b-b07b-0c32f4f868a4.png)
 
-Kokeilin taas selvittää NULL kerrallaan, että kuinka monta saraketta kysely palauttaa ja vastaukseksi sain kaksi
+Kokeilin taas selvittää NULL kerrallaan, että kuinka monta saraketta kysely palauttaa ja vastaukseksi sain kaksi, eli ei erroria.
 
 ```
 '+UNION+SELECT+NULL,NULL+FROM+v$version--
