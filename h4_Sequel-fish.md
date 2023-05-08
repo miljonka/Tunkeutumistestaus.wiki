@@ -304,7 +304,7 @@ Sitten kirjauduin saamillani tiedoilla ja sain tehtävän ratkaistuksi.
 
 ![2023-05-05_11-07](https://user-images.githubusercontent.com/112076418/236407414-17d0e1ef-0d9e-4648-bd77-f71059dbd497.png)
 
-Tarkoituksena oli saada Oracle tietokantojen tyyppi ja versio tulostettua.
+Tarkoituksena oli saada Oracle tietokannan tyyppi ja versio tulostettua.
 
 Kokeilin cheatsheetin mukaista `SELECT banner FROM v$version` lauseketta muodossa:
 
