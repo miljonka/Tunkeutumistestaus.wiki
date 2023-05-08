@@ -121,11 +121,11 @@ Vastaanottaja: CEO_bob'@'remppapojat.fi
 
 Moi, Bob!
 
-Olemme jo vuosikymmeneien ajan seuranneet rakennusalan päästöjä ja niiden vaikutusta ympäristöön, ja tehneet niistä kattavaa tutkimusta. Rakennusyritys Remppapojat pomppasi silmiimme monista yrityksistä tällä viikolla, kun huomasimme, että teidän yrityksenne päästöt ovat pelottavan korkealla. Meidän tehtävänä on varmistaa, että jokaisella yrityksellä on mahdollisuus toimia ympäristöystävällisesti, mutta silti tehokkaasti.
-
-* Yhdeksän kymmenestä rakennusalan yrityksistä on jo optimoinut päästönsä laskelmiemme avulla.
+Olemme jo vuosikymmeneien ajan seuranneet rakennusalan päästöjä ja niiden vaikutusta ympäristöön, ja tehneet niistä kattavaa tutkimusta. Rakennusyritys Remppapojat pomppasi silmiimme monista yrityksistä tällä viikolla, kun huomasimme, että teidän yrityksenne päästöt ovat pelottavan korkealla. Meidän tehtävänä on varmistaa, että jokaisella yrityksellä on mahdollisuus toimia ympäristöystävällisesti, mutta silti tehokkaasti. Kehotamme teitä optimoimaan päästönne mahdollisimman pian ympäristösakkojen välttämiseksi.
 
 * Tarjoamme tämän viikon aikana energiakriisin kunniaksi Remppapojille ilmaisen katsauksen laskelmiimme (norm. 2000€).
+
+* Yhdeksän kymmenestä rakennusalan yrityksistä on jo optimoinut päästönsä laskelmiemme avulla.
 
 Liitteenä olevasta excel tiedostosta löytyy valmiina yrityksenne päästömäärät ja laskelmakaavat niin, että ne saadaan standardien mukaisiksi.
 
