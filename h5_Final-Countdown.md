@@ -68,8 +68,8 @@ wget | Web downloader for command line
 
 ZIP tiedoston salasanan murtaminen on kaksi vaiheinen prosessi, jossa ensin erotetaan ZIP tiedostosta hash, ja sen jälkeen murretaan se. 
 ```
-`$ zip2john tiedosto.zip > hash` 
-`$ john hash`
+$ zip2john tiedosto.zip > hash
+$ john hash
 ```
 ```bash
 $ $HOME/john/run/zip2john tero.zip >tero.zip.hash
