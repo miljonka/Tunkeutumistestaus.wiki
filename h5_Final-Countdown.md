@@ -373,7 +373,7 @@ Dictionary cache hit:
 
 6b1628b016dff46e6fa35684be6acc96:summer 
 ```
-Sain hashin murrettua ja hashin takaa löyty sana 'summer'. 
+Sain hashin murrettua ja hashin takaa löytyi sana 'summer'. 
 
 --show komennolla voin tarkastella myös tulosta.
 
@@ -653,11 +653,11 @@ Aloitin tekemällä itselleni tiedoston joka sisältää "salasanoja"
 ```
 Sitten paketoin `file.txt` tiedoston ZIP tiedostoksi nimeltä `paketti.zip` ja annoin sille salasanan  
 
- -e = encrypt  
+
 
 ```bash
 ┌──(kali㉿kali)-[~/john]
-└─$ zip -e paketti.zip file.txt
+└─$ zip -e paketti.zip file.txt     // -e = encrypt  
 Enter password: 
 Verify password: 
   adding: file.txt (stored 0%)
@@ -751,7 +751,7 @@ Tiedostolle piti syöttää salasana:
 └─$ cat tiedosto.txt.gpg 
 �       �YS�!�u���P2���(S��mMth��q��pc����G�$���▒P���.��^7G,��I���q1���ǾW@�*���TTj��w;#y�
 ```
-Nyt minulla oli salattu tiedosto. Poistin alkuperäisen tiedoston komennolla `rm tiedosto.txt.gpg`
+Nyt minulla oli salattu tiedosto. Poistin alkuperäisen tiedoston komennolla `rm tiedosto.txt`
 
 ```bash
 ┌──(kali㉿kali)-[~/john]
