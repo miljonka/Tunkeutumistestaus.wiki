@@ -420,7 +420,7 @@ python3 -m http.server
 ```
 ![2023-04-20_14-09](https://user-images.githubusercontent.com/112076418/233348826-59ad84ac-61d4-471f-96c1-dffda49f885e.png)
 
-Kun serveri oli pystyssä, kokeilin ladata kuvan palvelimenlta wgetin avulla Kalille.
+Kun serveri oli pystyssä, kokeilin ladata kuvan palvelimelta wgetin avulla Kalille.
 
 ![2023-04-20_12-23](https://user-images.githubusercontent.com/112076418/233334841-8e721364-d52c-479c-8504-2ef5870ca0e7.png)
 
