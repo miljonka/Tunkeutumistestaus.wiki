@@ -260,7 +260,7 @@ $ export TERM=xterm
 Find files or ways to escalate privileges
 ```bash
 $ sudo -l
-$ find / -group <group-name>  // find group owned files
+$ find / -group {group-name}  // find group owned files
 $ -perm -4000 // find SUID
 $ -perm -2000 // find GUID
 $ netstat -tulnp // listening ports
