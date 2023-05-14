@@ -182,6 +182,7 @@ $ hydra -L {USER_FILE} -P /usr/share/wordlists/metasploit/unix_passwords.txt ssh
 // -P | passwords file
 // -l | username
 // -p | password
+// -s | define port other than default port
 ```
 https://www.kali.org/tools/hydra/
 
