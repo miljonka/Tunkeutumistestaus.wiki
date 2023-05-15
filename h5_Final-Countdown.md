@@ -294,7 +294,7 @@ $ -perm -4000 // find SUID
 $ -perm -2000 // find GUID
 $ netstat -tulnp // listening ports
 $ ss -ltnp // listening Ports
-$ find / -perm -o+w // find World Readable
+$ find / -perm -o+r // find readable
 $ find / -name {filename} 2>/dev/null // send error messages to a blackhole
 ```
 
