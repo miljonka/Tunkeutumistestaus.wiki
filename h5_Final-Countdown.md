@@ -255,6 +255,7 @@ BINWALK
 $ binwalk file | Displays the embedded data in the given file
 $ binwalk -e file | Displays and extracts the data from the given file
 $ binwalk --dd ".*" file | Displays and extracts the data from the given file
+```
 
 <br>
 
