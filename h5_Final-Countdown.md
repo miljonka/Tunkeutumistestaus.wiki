@@ -244,8 +244,6 @@ database.
 SELECT * FROM {table_name}; | Prints out all the data from the table {table_name}.
 ```
 ---
-Few really good tips I got from a fellow student [Sicki](https://github.com/therealhalonen/penetration_testing/blob/master/h5/personal_cheatsheet.md)
-
 
 Extract data from files
 
@@ -273,6 +271,8 @@ STEGOSUITE
 $ stegosuite extract -k {password} {file}  | extract data from given file
 ```
 ---
+
+Few really good tips I got from a fellow student [Sicki](https://github.com/therealhalonen/penetration_testing/blob/master/h5/personal_cheatsheet.md)
 
 **When inside a system:**
 
