@@ -246,6 +246,33 @@ SELECT * FROM {table_name}; | Prints out all the data from the table {table_name
 ---
 Few really good tips I got from a fellow student [Sicki](https://github.com/therealhalonen/penetration_testing/blob/master/h5/personal_cheatsheet.md)
 
+---
+Extract data from files
+
+BINWALK
+
+```bash
+$ binwalk file | Displays the embedded data in the given file
+$ binwalk -e file | Displays and extracts the data from the given file
+$ binwalk --dd ".*" file | Displays and extracts the data from the given file
+
+<br>
+
+EXIFTOOL
+
+```bash
+$ exitftool file | shows the metadata of the given file
+```
+
+<br>
+
+STEGOSUITE
+
+```bash
+$ stegosuite extract -k {password} {file}  | extract data from given file
+```
+---
+
 **When inside a system:**
 
 Improved shell:
