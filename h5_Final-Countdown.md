@@ -348,7 +348,8 @@ https://gtfobins.github.io/
 Reverse shell cheatsheet \
 https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
 
-
+Metasploitable 2 Exploitability Guide \
+https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/
 
 
 
