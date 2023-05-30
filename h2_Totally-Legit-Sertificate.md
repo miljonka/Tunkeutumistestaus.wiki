@@ -22,7 +22,7 @@ ResultSet resultSet = statement.executeQuery();
 - Artikkeli kertoo mitä XSS on, minkä tyyppisiä XSS hyökkäyksiä on ja miten hyökkäykset toimivat.
 - Artikkelissa on myös ohjeita hyökkäyksiltä suojautumiseen.
 
-XSS eli Cross-site scripting on hyökkäys, jossa manipuloidaan webbisivua lähettämään käyttäjilleen haitallista koodia muiden käyttäjien selaimiin selaimen osoitekentän kautta. 
+XSS eli Cross-site scripting on hyökkäys, jossa manipuloidaan webbisivua lähettämään käyttäjilleen haitallista koodia muiden käyttäjien selaimiin esimerkiksi selaimen osoitekentän kautta. 
 
 Esimerkki manipuloidusta URLista: 
 ```
