@@ -19,7 +19,7 @@ ResultSet resultSet = statement.executeQuery();
 
 **PortSwigger: [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)**
 
-- Artikkeli kertoo mitä XXS on, minkä tyyppisiä XXS hyökkäyksiä on ja miten hyökkäykset toimivat.
+- Artikkeli kertoo mitä XSS on, minkä tyyppisiä XSS hyökkäyksiä on ja miten hyökkäykset toimivat.
 - Artikkelissa on myös ohjeita hyökkäyksiltä suojautumiseen.
 
 XSS eli Cross-site scripting on hyökkäys, jossa manipuloidaan webbisivua lähettämään käyttäjilleen haitallista koodia muiden käyttäjien selaimiin selaimen osoitekentän kautta. 
