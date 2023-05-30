@@ -147,7 +147,15 @@ Sitten asetin asetukset ja käynnistin hyökkäyksen.
 
 ![2023-03-29_19-15](https://user-images.githubusercontent.com/112076418/228602180-28e31892-7009-46ab-992b-9b617cda944a.png)
 
-Hyökkäys onnistui! MySQL palveluun pääsee sisälle käyttäjällä "root" ilman salasanaa. Metasploit ei suoraan avaa istuntoa, joten kokeilin manuaalisesti kirjautua mySQL palveluun komennolla: `mysql -h 192.168.56.5 -u root`. Parametrejä: `-h` = host, `-u` = user, `-p` = password (Tässä tapauksessa ei tarvinnut käyttää salasanaa)
+Hyökkäys onnistui! MySQL palveluun pääsee sisälle käyttäjällä "root" ilman salasanaa. Metasploit ei suoraan avaa istuntoa, joten kokeilin manuaalisesti kirjautua mySQL palveluun komennolla: `mysql -h 192.168.56.5 -u root`. 
+
+Parametrejä: 
+
+```
+-h = host
+-u = user, 
+-p = password (Tässä tapauksessa ei tarvinnut käyttää salasanaa)
+```
 
 ![2023-03-29_19-20](https://user-images.githubusercontent.com/112076418/228603397-8347535f-a5ab-4136-97cb-eaf36ee94d19.png)
 
