@@ -183,6 +183,7 @@ $ hydra -L {USER_FILE} -P /usr/share/wordlists/metasploit/unix_passwords.txt ssh
 // -l | username
 // -p | password
 // -s | define port other than default port
+// -e nsr | try "n" null password, "s" login as pass and/or "r" reversed login
 ```
 https://www.kali.org/tools/hydra/
 
