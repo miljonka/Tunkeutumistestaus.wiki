@@ -261,7 +261,7 @@ $ binwalk --dd ".*" file | Displays and extracts the data from the given file
 EXIFTOOL
 
 ```bash
-$ exitftool file | shows the metadata of the given file
+$ exiftool file | shows the metadata of the given file
 ```
 
 <br>
