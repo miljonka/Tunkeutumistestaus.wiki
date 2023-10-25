@@ -290,13 +290,13 @@ $ export TERM=xterm
 Find files or ways to escalate privileges
 ```bash
 $ sudo -l
-$ find / -group {group-name}  // find group owned files
 $ -perm -4000 // find SUID
 $ -perm -2000 // find GUID
 $ netstat -tulnp // listening ports
 $ ss -ltnp // listening Ports
 $ find / -perm -o+r // find readable
 $ find / -name {filename} 2>/dev/null // send error messages to a blackhole
+$ find / -user {username} -group {groupname} -size {} 2>/dev/null // find files by username, groupname and/or size
 ```
 
 Download hosted files to victim computer:
