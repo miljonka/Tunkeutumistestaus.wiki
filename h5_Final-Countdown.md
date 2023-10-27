@@ -237,6 +237,7 @@ secret nakkipaketti
 MySQL commands
 ```bash
 $ mysql -h {target_IP} -u {user}
+$ psql -h 0.0.0.0 -p {port} -U {user} //postgres
 
 SHOW databases; | Prints out the databases we can access.
 USE {database_name}; | Set to use the database named {database_name}.
@@ -244,6 +245,12 @@ SHOW tables; | Prints out the available tables inside the current
 database.
 SELECT * FROM {table_name}; | Prints out all the data from the table {table_name}.
 ```
+MySQL commands:
+https://medium.com/@mandeepkaur1/a-list-of-mysql-commands-c4d0d244aa5c
+
+PSQL commands:
+https://www.commandprompt.com/education/postgresql-basic-psql-commands/
+
 ---
 
 Extract data from files
