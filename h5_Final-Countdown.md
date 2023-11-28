@@ -232,6 +232,16 @@ c2VjcmV0IG5ha2tpcGFrZXR0aQo=
 $ echo "c2VjcmV0IG5ha2tpcGFrZXR0aQo=" | base64 -d                                                                                                         
 secret nakkipaketti
 ```
+
+Hexadecimal encode & decode
+
+```bash
+$ echo -n 'murtovaras' | xxd -p
+6d7572746f7661726173
+
+$ echo -n '6d7572746f7661726173' | xxd -r -p
+murtovaras
+```
 ---
 
 MySQL commands
