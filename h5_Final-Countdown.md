@@ -137,11 +137,12 @@ GOBUSTER
 ```bash
 $ gobuster dir -u http://{target_IP}/ -w /usr/share/wordlists/dirb/common.txt
 
+$ gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt 
 $ gobuster vhost -u http://{target_IP} -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt 
 
 
 // dir | directories
-// vhost | subdomains
+// vhost & dns | subdomains
 // -u | url
 // -w | wordlist
 ```
