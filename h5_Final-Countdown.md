@@ -152,7 +152,10 @@ https://www.kali.org/tools/gobuster/
 
 FFUF
 ```bash
-$ ffuf -u http://192.168.56.5/FUZZ -w /usr/share/wordlists/dirb/common.txt 
+$ ffuf -u http://{IP}/FUZZ -w /usr/share/wordlists/dirb/common.txt 
+
+$ ffuf -u http://{IP}/ -H "Host: FUZZ.example.com" -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -fs 154
+
 // -u | url
 // -w | wordlist
 // -e .aspx,.html,.php,.txt | file extensions
