@@ -155,6 +155,7 @@ FFUF
 $ ffuf -u http://192.168.56.5/FUZZ -w /usr/share/wordlists/dirb/common.txt 
 // -u | url
 // -w | wordlist
+// -e .aspx,.html,.php,.txt | file extensions
 ```
 https://www.kali.org/tools/ffuf/
 
