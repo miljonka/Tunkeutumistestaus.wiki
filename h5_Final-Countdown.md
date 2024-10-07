@@ -392,9 +392,9 @@ Cool customizable bruteforce script
 #!/bin/bash
 
 # Define variables
-password='Cicada$M6Corpb*@Lp#nZp!8'
-domain_or_ip="10.10.11.35"
-share="HR"   # replace with the SMB share you want to access
+password='passwordhere'
+domain_or_ip="ipaddresshere"
+share="sharename"   # replace with the SMB share you want to access
 
 # Loop through the file with usernames
 while IFS= read -r username; do
