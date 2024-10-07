@@ -176,6 +176,8 @@ $ smbclient \\\\{target_IP}\\{sharename}
 ```
 smbclient commands: https://www.computerhope.com/unix/smbclien.htm
 
+crackmapexec smb <domainame> -u "username" -p '' --rid-brute | grep SidTypeUser
+//enumerate users
 ---
 
 Login cracker
