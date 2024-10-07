@@ -167,17 +167,20 @@ https://www.kali.org/tools/ffuf/
 SMBCLIENT
 
 ```bash
-$ smbclient -L {target_IP] 
+$ smbclient -L {target_IP} 
 // -L, --list=HOST                              Get a list of shares available on a host
 
 $ smbclient \\\\{target_IP}\\{sharename}
 // Connect to share
 
+$ nxc smb {target_IP} -u 'a' -p '' --shares
+// check available shares & permissions with netexec
+$ nxc smb {target_IP} -u guest -p '' --rid-brute
+// rid-brute to find usernames
+$ nxc smb {target_IP} -u usernames.txt -p 'password' --continue-on-success
+// bruteforce to find username matching with the password
 ```
 smbclient commands: https://www.computerhope.com/unix/smbclien.htm
-
-crackmapexec smb <domainame> -u "username" -p '' --rid-brute | grep SidTypeUser
-//enumerate users
 ---
 
 Login cracker
