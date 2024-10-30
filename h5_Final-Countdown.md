@@ -162,6 +162,10 @@ $ ffuf -u http://{IP}/ -H "Host: FUZZ.example.com" -w /usr/share/seclists/Discov
 ```
 https://www.kali.org/tools/ffuf/
 
+```bash
+whatweb localhost:8080   //scan webserver for information
+```
+
 ---
 
 SMBCLIENT
