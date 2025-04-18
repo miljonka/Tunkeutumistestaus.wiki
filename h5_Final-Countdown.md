@@ -185,6 +185,7 @@ $ nxc smb {target_IP} -u usernames.txt -p 'password' --continue-on-success
 // bruteforce to find username matching with the password
 ```
 smbclient commands: https://www.computerhope.com/unix/smbclien.htm
+
 ---
 
 Login cracker
